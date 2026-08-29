@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "@heroui/styles"; 
+
+.file-upload-card .disclosure__body {
+  padding: 0;
+}
+
+/* .main-content {
+  min-height: 100dvh;
+  max-width: 80%;
+  margin: auto;
+} */
